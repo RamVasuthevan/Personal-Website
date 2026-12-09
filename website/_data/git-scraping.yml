@@ -19,7 +19,7 @@
   name_url: https://github.com/RamVasuthevan/city-of-toronto-short-term-rentals-registration
   notes: 
     - "Downloads [Short Term Rentals Registrations](https://open.toronto.ca/dataset/short-term-rentals-registration/)"
-  updated: "Daily at 16:30 UTC ie 12:30 pm EST <br> (The [data source](https://ckan0.cf.opendata.inter.prod-toronto.ca/en/dataset/activity/lobbyist-registry) is updated around 12 pm everyday)"
+  updated: "Daily at 16:30 UTC ie 11:30 am EST <br> (The [data source](https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/resource_show?id=9c235257-b09f-441e-bcad-1495607f9a82) is updated around 15:00 UTC ie 10 am EST everyday)"
 - name: "WHOIS TLDs"
   name_url: https://github.com/RamVasuthevan/whois-server-list
   notes: 
